@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_bg_progress_gradient.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/bg_progress_gradient.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/layout_item_weekly_forecast.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/layout/item_weekly_forecast.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_bg_hourly_inactive.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/bg_hourly_inactive.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_ic_map_pin.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/ic_map_pin.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_ic_rain.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/ic_rain.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_ic_cloud.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/ic_cloud.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_bg_drag_handle.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/bg_drag_handle.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_bg_glass_sheet.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/bg_glass_sheet.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/layout_dialog_city_selector.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/layout/dialog_city_selector.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_ic_sun.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/ic_sun.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_ic_add.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_ic_menu.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/ic_menu.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_bg_temp_bar.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/bg_temp_bar.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_bg_glass_card.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/bg_glass_card.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_bg_night_sky.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/bg_night_sky.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_bg_hourly_active.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/bg_hourly_active.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_ic_moon.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/ic_moon.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/layout_item_hourly_forecast.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/layout/item_hourly_forecast.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_bg_circle_button.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/bg_circle_button.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/drawable_ic_arrow_right.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/drawable/ic_arrow_right.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/layout_activity_main.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.mohirdev.weatherapp-merged_res-32:/layout_item_city.xml.flat",
+        "source": "com.mohirdev.weatherapp-main-34:/layout/item_city.xml"
+    }
+]

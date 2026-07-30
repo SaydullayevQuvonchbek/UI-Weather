@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Weather App</string>
+    <string name="default_city">Montreal</string>
+    <string name="default_temp">19°</string>
+    <string name="default_condition">Mostly Clear</string>
+    <string name="default_high_low">H:24°   L:18°</string>
+    <string name="hourly_forecast">Hourly Forecast</string>
+    <string name="weekly_forecast">Weekly Forecast</string>
+    <string name="air_quality_title">::: AIR QUALITY</string>
+    <string name="air_quality_val">3-Low Health Risk</string>
+    <string name="see_more">See more    ></string>
+    <string name="uv_index_title">☀ UV INDEX</string>
+    <string name="uv_index_val">4</string>
+    <string name="uv_index_sub">Moderate</string>
+    <string name="sunrise_title">🌅 SUNRISE</string>
+    <string name="sunrise_val">5:28 AM</string>
+    <string name="sunrise_sub">Sunset: 7:25PM</string>
+    <string name="wind_title">💨 WIND</string>
+    <string name="wind_val">9.7</string>
+    <string name="wind_unit">km/h</string>
+    <string name="rainfall_title">💧 RAINFALL</string>
+    <string name="rainfall_val">1.8 mm</string>
+    <string name="rainfall_sub">in last hour</string>
+    <string name="rainfall_expected">1.2 mm expected in next 24h</string>
+</resources>
