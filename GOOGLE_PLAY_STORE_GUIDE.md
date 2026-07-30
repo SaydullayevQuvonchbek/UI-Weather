@@ -12,7 +12,7 @@ Ushbu qo'llanmada **Weather - Live Forecast** ilovasini Google Play Market (Goog
 - **Version Code**: `1`
 - **Version Name**: `1.0.0`
 - **Min SDK**: API 24 (Android 7.0)
-- **Target SDK**: API 34 (Android 14 - Google Play bo'yicha eng so'nggi talablarga mos)
+- **Target SDK**: API 35 (Android 15 - Google Play Storening eng yangi majburiy talabiga mos)
 
 ---
 
