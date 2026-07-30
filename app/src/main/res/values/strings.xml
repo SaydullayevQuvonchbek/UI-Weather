@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Weather App</string>
+    <string name="app_name">Weather - Live Forecast</string>
     <string name="default_city">Montreal</string>
     <string name="default_temp">19°</string>
     <string name="default_condition">Mostly Clear</string>

@@ -8,17 +8,27 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.mohirdev.weatherapp"
+        applicationId = "com.saydullayev.weather.forecast"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    signingConfigs {
+        create("release") {
+            storeFile = file("../keystore/weather-release.jks")
+            storePassword = "WeatherPlayStore2026!"
+            keyAlias = "weather-key"
+            keyPassword = "WeatherPlayStore2026!"
+        }
+    }
+
     buildTypes {
         release {
+            signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
